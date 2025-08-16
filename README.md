@@ -2,16 +2,16 @@
 
 ## Informações Gerais
 
-Nome:
-Matricula:
+Nome: Ítalo Eduardo Carneiro da Silva
+Matricula:898961
 
 ## Tela de inspeção com navegador
 
-`<Coloque aqui o print da tela de inspeção do seu navegador>`
+![Print tela de inspeção Amazon](images/amazon_print.png)
 
 ## Tela de projeto no Replit
 
-`<Coloque aqui o print da tela do projeto no Replit>`
+![Print página simples no Replit](images/replit_print.png)
 
 
 ## Orientações sobre Linguagem MarkDown
